@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.8.8",
+          "date": "2026-11-28T14:37:47Z",
+          "localizedDescription": "Both apps\r\n- AetherEngine 7.77.0:\r\n  - Fixes catch-up programmes failing right at the start.\r\n  - Smoother playback on some Blu-ray remuxes.\r\n  - Apple TV: stereo after a surround title no longer comes out as 5.1, and 7.1 reaches 5.1 soundbars as 5.1.\r\n\r\nApple TV\r\n- Catch-up programmes can now be rewound and fast-forwarded. Jumps past what's loaded restart the stream from that minute.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.8.8/AIOStreams-tvOS.ipa",
+          "size": 14125293,
+          "minOSVersion": "18.0",
+          "sha256": "04159ec2ca4359dba43f419ec785937d55b9dedb1ae9de9fe43621bd5a1d9c72"
+        },
+        {
           "version": "0.8.7",
           "date": "2026-11-28T04:33:27Z",
           "localizedDescription": "Both apps\r\n- .ass/.ssa subtitles now follow your subtitle Size and Position settings, like the official apps. Regular dialogue moves and scales, while signs the file places itself stay put.\r\n\r\nApple TV\r\n- Channels without guide data can now be selected and played from the guide.\r\n\r\niPhone and iPad\r\n- Diagnostics reports now show whether Dialogue boost, Night mode, the channel limit and Binaural were applied to the current stream.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.8.7/AIOStreams-tvOS.ipa",
           "size": 14082582,
-          "minOSVersion": "18.0",
-          "sha256": "e37484e972b56cae782216a48244f1a8e3b8acacbd18a42eaa0eeb45ec81b415"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.8.6",
