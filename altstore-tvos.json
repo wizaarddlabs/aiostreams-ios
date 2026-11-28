@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.8.81",
+          "date": "2026-11-28T20:34:59Z",
+          "localizedDescription": "Both apps\r\n- Catch-up rewind and fast-forward now also work with the other common Xtream catch-up link format (timeshift.php).\r\n- Diagnostics reports now show a catch-up link's format and whether it can be seeked.\r\n\r\nApple TV\r\n- Home loads all its rows at once, so one slow row no longer holds up the rest.\r\n- Diagnostics reports now name any server request that takes more than 5 seconds.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.8.81/AIOStreams-tvOS.ipa",
+          "size": 14129898,
+          "minOSVersion": "18.0",
+          "sha256": "992da758439d12e9ee53965e5b46a95fe966c781a2ad02990f2cd3fa4fc737b9"
+        },
+        {
           "version": "0.8.8",
           "date": "2026-11-28T14:37:47Z",
           "localizedDescription": "Both apps\r\n- AetherEngine 7.77.0:\r\n  - Fixes catch-up programmes failing right at the start.\r\n  - Smoother playback on some Blu-ray remuxes.\r\n  - Apple TV: stereo after a surround title no longer comes out as 5.1, and 7.1 reaches 5.1 soundbars as 5.1.\r\n\r\nApple TV\r\n- Catch-up programmes can now be rewound and fast-forwarded. Jumps past what's loaded restart the stream from that minute.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.8.8/AIOStreams-tvOS.ipa",
           "size": 14125293,
-          "minOSVersion": "18.0",
-          "sha256": "04159ec2ca4359dba43f419ec785937d55b9dedb1ae9de9fe43621bd5a1d9c72"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.8.7",
