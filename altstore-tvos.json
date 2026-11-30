@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.9.0",
+          "date": "2026-11-30T01:17:27Z",
+          "localizedDescription": "Apple TV\r\n- Live TV redesigned after the official app:\r\n  - A programme panel above the guide shows the channel, title, time left with a progress bar, the description, and Watch, From the start or Reminder, with the programme's picture beside it.\r\n  - The selected programme is highlighted in white, and a red line marks the current time through the guide.\r\n  - Guide/Channels and the day picker sit beside the channel groups.\r\n  - Moving up and down the guide keeps its time position instead of jumping sideways.\r\n- Hold Play on a title's page to choose a version, or to play straight away if Play normally lists versions.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.0/AIOStreams-tvOS.ipa",
+          "size": 14167401,
+          "minOSVersion": "18.0",
+          "sha256": "c90e45e6f0660566a0cc257e92877c556a00d630dd8ce13d3d0ed09580db7ddb"
+        },
+        {
           "version": "0.8.81",
           "date": "2026-11-28T20:34:59Z",
           "localizedDescription": "Both apps\r\n- Catch-up rewind and fast-forward now also work with the other common Xtream catch-up link format (timeshift.php).\r\n- Diagnostics reports now show a catch-up link's format and whether it can be seeked.\r\n\r\nApple TV\r\n- Home loads all its rows at once, so one slow row no longer holds up the rest.\r\n- Diagnostics reports now name any server request that takes more than 5 seconds.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.8.81/AIOStreams-tvOS.ipa",
           "size": 14129898,
-          "minOSVersion": "18.0",
-          "sha256": "992da758439d12e9ee53965e5b46a95fe966c781a2ad02990f2cd3fa4fc737b9"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.8.8",
