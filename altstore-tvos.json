@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.9.2",
+          "date": "2026-11-30T13:45:26Z",
+          "localizedDescription": "Both apps\r\n- Subtitle backgrounds now sit behind each line's words. Before, they could be out of line with the text, and an empty strip could show under the last line.\r\n\r\niPhone & iPad\r\n- Updated to the latest AIOStreams web app: faster scrolling in long lists, the overview banner's artwork fades out smoothly at the edges, and updated Greek, Swedish, Portuguese and Polish translations.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.2/AIOStreams-tvOS.ipa",
+          "size": 14198888,
+          "minOSVersion": "18.0",
+          "sha256": "90ee8843343a99ae1800435f0a63978acab203da5c1e1ba9ceb59a7e1b792fd2"
+        },
+        {
           "version": "0.9.1",
           "date": "2026-11-30T03:04:46Z",
           "localizedDescription": "Apple TV\r\n- The Live TV guide keeps its time position as you move up and down between channels.\r\n- Holding up or down and clicking in the guide no longer leaves it blank.\r\n- The red current-time line now runs unbroken from the times into the guide.\r\n- Smoother scrolling in the guide.\r\n- Live TV's channel groups no longer scroll under the day and Guide/Channels buttons.\r\n- Back in Live TV goes to the top of the page first; Back again goes Home.\r\n- New Show report in Settings → About: the app's recent log on screen, to photograph when reporting a problem.\r\n\r\nBoth apps\r\n- Catch-up rewinding works with providers whose logins contain special characters.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.1/AIOStreams-tvOS.ipa",
           "size": 14196338,
-          "minOSVersion": "18.0",
-          "sha256": "d1a71c1be8d5ae9015e3da740b37cd0826b8045e7f8757fe021e36c254f08be3"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.9.0",
