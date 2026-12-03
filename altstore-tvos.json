@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.9.6",
+          "date": "2026-12-03T21:24:15Z",
+          "localizedDescription": "iPhone & iPad\r\n- Updated to the latest AIOStreams web app:\r\n  - an account menu in the top bar;\r\n  - playback moves on to the next version by itself when one fails or stalls;\r\n  - links typed into search play directly;\r\n  - a new \"tiny\" subtitle size, with picture subtitles shrinking too;\r\n  - the artwork background on every page;\r\n  - faster settings and updated translations.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.6/AIOStreams-tvOS.ipa",
+          "size": 14242935,
+          "minOSVersion": "18.0",
+          "sha256": "9df1c2e0d0be491cde922d14d66612987912c0b59d6e1789c45c92a9b2a64596"
+        },
+        {
           "version": "0.9.5",
           "date": "2026-12-03T02:05:32Z",
           "localizedDescription": "Apple TV\r\nNew player timeline, closer to Apple's own player:\r\n- The current time follows the playhead, with time played and time left at either end of the bar.\r\n- The preview frame shows above the bar while scrubbing, no longer behind the controls.\r\n- The controls open on the timeline.\r\n- Click quickly left or right to fast forward or rewind; each further click goes faster (10×, 30×, 60×, 120×), and the other way slows down, then reverses. Holding scrubs more smoothly too.\r\n- While paused, moving along the timeline picks a spot without jumping, with a mark where you were. Press Select or play/pause to go there and play, or Back to stay put.\r\n\r\nAlso:\r\n- New Lossless TrueHD and DTS setting (Settings → Audio): sends them as lossless PCM up to 7.1 instead of Dolby Digital Plus 5.1. For receivers on HDMI or eARC.\r\n- Top Shelf shows Continue watching and Next up again on tvOS 26 and later (you may need to restart the Apple TV once).\r\n- You now opens Who's watching? to switch profiles, and shows your name in the side menu. Focus starts on the first profile, and Back goes back to the app.\r\n\r\niPhone & iPad\r\n- Joining a Watch Together session catches up to the group in fewer jumps.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.5/AIOStreams-tvOS.ipa",
           "size": 14242941,
-          "minOSVersion": "18.0",
-          "sha256": "2f0c36ebba8fcd55956c67fbee73f8b5c67acea2d1ebc7c5206b779d1d53d6a3"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.9.4",
