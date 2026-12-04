@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.9.8",
+          "date": "2026-12-04T22:21:46Z",
+          "localizedDescription": "iPhone & iPad\r\n- Updated to the latest AIOStreams web app: updated translations, with unfinished ones no longer shown.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.8/AIOStreams.ipa",
+          "size": 19369686,
+          "minOSVersion": "18.0",
+          "sha256": "b77a5cb435b5eef920c3222f94dd05da84ac8306e1fdcb32d504e5230d1423a0"
+        },
+        {
           "version": "0.9.7",
           "date": "2026-12-04T01:56:41Z",
           "localizedDescription": "iPhone & iPad\r\n- Fixes the app getting stuck on its logo at launch in v0.9.6.\r\n- Includes everything from v0.9.6: the latest AIOStreams web app with an account menu in the top bar, playback moving on to the next version by itself when one fails or stalls, links typed into search playing directly, a new \"tiny\" subtitle size, the artwork background on every page, and faster settings.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.7/AIOStreams.ipa",
           "size": 19363745,
-          "minOSVersion": "18.0",
-          "sha256": "9b9a18d8f6a894d52fdbdaa4aa735dd056dc22463bb2db118f4dfab45d17a408"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.9.6",
