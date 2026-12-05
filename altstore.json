@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.9.9",
+          "date": "2026-12-05T02:23:05Z",
+          "localizedDescription": "Apple TV\r\n- Fixes the player getting stuck on its spinner after pressing Home and going back into the app; it now picks up where it was, paused.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.9/AIOStreams.ipa",
+          "size": 19369686,
+          "minOSVersion": "18.0",
+          "sha256": "77ad56b2fcda24124f79ac675684331d5f2793db186e1375af43c39f7472a67f"
+        },
+        {
           "version": "0.9.8",
           "date": "2026-12-04T22:21:46Z",
           "localizedDescription": "iPhone & iPad\r\n- Updated to the latest AIOStreams web app: updated translations, with unfinished ones no longer shown.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.9.8/AIOStreams.ipa",
           "size": 19369686,
-          "minOSVersion": "18.0",
-          "sha256": "b77a5cb435b5eef920c3222f94dd05da84ac8306e1fdcb32d504e5230d1423a0"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.9.7",
