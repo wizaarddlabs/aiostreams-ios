@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.12.0",
+          "date": "2026-12-06T22:37:17Z",
+          "localizedDescription": "tvOS\r\n\r\nNew\r\n- Usenet on Apple TV. AIOStreams' own engine (v1.2.5) now runs inside the Apple TV app too. Usenet versions are listed and stream straight from the usenet servers in your configuration, without the server streaming them. You can turn this off under Settings → Playback → Streaming on this device.\r\n  - A release with several files plays the one your server picks for the episode or film.\r\n  - Torrents still aren't listed on Apple TV.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.12.0/AIOStreams.ipa",
+          "size": 23220284,
+          "minOSVersion": "18.0",
+          "sha256": "516d5db307f505787b50d8341b904ce5771b8fbf8f9c71a00c5a3d7512bdbd22"
+        },
+        {
           "version": "0.11.0",
           "date": "2026-12-06T18:25:25Z",
           "localizedDescription": "iOS / iPadOS\r\n\r\nNew\r\n- Torrents and usenet, streamed on your iPhone or iPad. AIOStreams' own engine (v1.2.5, the same one the Android app uses) now runs inside the app. Torrent and usenet versions play straight from peers and usenet servers, without the server streaming them. Turn it on under Settings → Player → Streaming on this device, where you can also set the upload limit, disk cache and VPN.\r\n  - It streams while you watch, including in Picture in Picture. iOS pauses it when the app is in the background without playing.\r\n  - Torrent and usenet versions can't be downloaded for offline yet.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.11.0/AIOStreams.ipa",
           "size": 23220769,
-          "minOSVersion": "18.0",
-          "sha256": "02326386bb9897ace8f33ea438ba83fcbc96b0ac3b1d68074ed28d57fc666d76"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.10.1",
