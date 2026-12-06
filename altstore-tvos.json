@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.11.0",
+          "date": "2026-12-06T18:25:25Z",
+          "localizedDescription": "iOS / iPadOS\r\n\r\nNew\r\n- Torrents and usenet, streamed on your iPhone or iPad. AIOStreams' own engine (v1.2.5, the same one the Android app uses) now runs inside the app. Torrent and usenet versions play straight from peers and usenet servers, without the server streaming them. Turn it on under Settings → Player → Streaming on this device, where you can also set the upload limit, disk cache and VPN.\r\n  - It streams while you watch, including in Picture in Picture. iOS pauses it when the app is in the background without playing.\r\n  - Torrent and usenet versions can't be downloaded for offline yet.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.11.0/AIOStreams-tvOS.ipa",
+          "size": 14242616,
+          "minOSVersion": "18.0",
+          "sha256": "cba0963b5fa14a298122c2c2fe67587f65a4d1a8c072230bc86c6fb0c55af957"
+        },
+        {
           "version": "0.10.1",
           "date": "2026-12-05T15:10:38Z",
           "localizedDescription": "v0.10.0\r\n\r\niOS / iPadOS\r\n\r\nFixed\r\n- Pressing Back after \"No versions were found\" now goes straight to where you pressed Play. It used to take two presses, because the title page was opened a second time behind the version list. This happened when \"play the first version\" was on. (#20)",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.10.1/AIOStreams-tvOS.ipa",
           "size": 14242621,
-          "minOSVersion": "18.0",
-          "sha256": "a81e61024f37370e4f65e81491c3039117dbc39ad51dceafec148802f507a6ae"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.9.9",
