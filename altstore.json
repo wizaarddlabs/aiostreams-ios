@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.15.0",
+          "date": "2026-12-07T17:30:47Z",
+          "localizedDescription": "What's new\r\n\r\niPhone & iPad\r\n- Latest AIOStreams web app.\r\n  - Continue watching and Next up are one row by default. You can turn this off in settings.\r\n  - Drop show in the menu of Next up's episodes takes a show off Next up for good.\r\n  - Community site: add custom CSS, quick filter packs, templates and formatters from the AIOStreams community site.\r\n\r\nApple TV\r\n- Continue watching and Next up are one row by default, on the home screen and in the Top Shelf, as in the web app. Settings → Merge continue watching and next up turns it off.\r\n- Drop show: hold Select on a Next up episode to drop its show from Next up. This needs a server that supports it.\r\n\r\nBoth\r\n- AIOStreams engine v1.2.6: usenet releases with articles posted out of order now stream correctly.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.15.0/AIOStreams.ipa",
+          "size": 23775080,
+          "minOSVersion": "18.0",
+          "sha256": "d539f207f268d94bb91e61c03c93050efd35a1cca0c2851c5711414076e2a557"
+        },
+        {
           "version": "0.14.0",
           "date": "2026-12-07T16:10:31Z",
           "localizedDescription": "What's new\r\n\r\niPhone & iPad\r\n- Liquid glass. Settings → Theme → Glass surface now has a Liquid glass option beside Frosted and Solid. It's clear glass, lit along its edges, rather than frosted.\r\n- Native Liquid glass tab bar (iOS 26). With Liquid glass chosen, the bottom bar is drawn as the system's own glass, which bends what's behind it like Apple's apps. It slides down out of the way as you scroll and back up when you scroll up.\r\n- Glass everywhere else too. Menus, popovers, sheets, settings cards, tab groups and pill tabs all turn to clear glass with Liquid glass on.\r\n- AirPlay with picture for more titles. AV1, VP9, VC-1 and other titles your device decodes itself used to send only sound to an AirPlay TV. They're now re-encoded on the fly so the picture goes too.\r\n\r\nApple TV\r\n- A new Discover page, laid out like the web app's:\r\n  - the catalog's name with its type beside it, and a title count;\r\n  - Movies, Shows and Collections tabs;\r\n  - a catalog picker, and the catalog's genres (as pills, or a picker when there are many);\r\n  - All and Unwatched filters, plus more filters and sorts on a plain Jellyfin server;\r\n  - a poster grid with watched checkmarks and progress bars that loads more as you scroll;\r\n  - it reopens the catalog you last browsed.\r\n\r\nBoth\r\n- AetherEngine 7.79.0, the playback engine.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.14.0/AIOStreams.ipa",
           "size": 23744028,
-          "minOSVersion": "18.0",
-          "sha256": "0312a53fc83e47dcb447fecdff47b9db31b6902702a614f29b253cff66619cfe"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.13.0",
