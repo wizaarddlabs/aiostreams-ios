@@ -73,6 +73,21 @@ final class Bridge: NSObject {
           if (!handler) return;
           const listeners = new Set();
           const send = (message) => handler.postMessage(JSON.stringify(message));
+          let liquidGlass = null; // Confirm the current native preference after every navigation.
+          window.__iosLiquidGlass = {
+            get enabled() { return liquidGlass; },
+            sync(value) {
+              if (typeof value !== 'boolean' || value === liquidGlass) return;
+              liquidGlass = value;
+              window.dispatchEvent(new Event('ios-liquid-glass-change'));
+            },
+            set(value) {
+              if (liquidGlass === null || typeof value !== 'boolean' || value === liquidGlass) return;
+              try { send({type: 'liquid-glass', enabled: value}); } catch (_) { return; }
+              liquidGlass = value;
+              window.dispatchEvent(new Event('ios-liquid-glass-change'));
+            },
+          };
           Object.defineProperty(window, '__aiostreamsAppReceive', {
             value(message) {
               for (const listener of listeners) {

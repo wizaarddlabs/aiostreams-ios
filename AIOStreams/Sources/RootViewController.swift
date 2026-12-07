@@ -19,6 +19,8 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
     private let levels = Levels()
     private let bridge = Bridge()
     private var webView: WKWebView!
+    private var nativeNavigation: NativeNavigation!
+    private var navigationState: [String: Any] = [:]
     private var player: PlayerChannel!
     private var pictureInPicture: PictureInPicture!
     /// The web app's logo, covering the page until its own splash has drawn.
@@ -65,6 +67,9 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
         configuration.userContentController.addUserScript(
             WKUserScript(source: FullBleedWebView.columnStyle, injectionTime: .atDocumentEnd, forMainFrameOnly: true)
         )
+        configuration.userContentController.addUserScript(
+            WKUserScript(source: NativeNavigation.script, injectionTime: .atDocumentEnd, forMainFrameOnly: true)
+        )
         if let seed = DemoMode.storageScript {
             configuration.userContentController.addUserScript(
                 WKUserScript(source: seed, injectionTime: .atDocumentStart, forMainFrameOnly: true)
@@ -97,6 +102,9 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
                 view.bottomAnchor.constraint(equalTo: root.bottomAnchor),
             ])
         }
+        let navigation = NativeNavigation(webView: webView)
+        root.addSubview(navigation)
+        nativeNavigation = navigation
         let cover = LaunchLogo(frame: root.bounds)
         cover.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         root.addSubview(cover)
@@ -324,6 +332,19 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
         if player.handle(type, message) { return }
         if DownloadQueue.shared.handle(type, message) { return }
         switch type {
+        case "liquid-glass":
+            guard let enabled = message["enabled"] as? Bool else { return }
+            UserDefaults.standard.set(enabled, forKey: "liquidGlassEnabled")
+            if !enabled { nativeNavigation.isHidden = true }
+        case "native-navigation":
+            navigationState = message
+            let enabled = UserDefaults.standard.object(forKey: "liquidGlassEnabled") as? Bool ?? true
+            let accepted = nativeNavigation.update(message, fullscreen: fullscreen || !enabled)
+            if let revision = message["revision"] as? Int {
+                webView.evaluateJavaScript("window.__iosNativeNavAck && window.__iosNativeNavAck(\(revision), \(accepted));") { [weak self] _, error in
+                    if error != nil { self?.nativeNavigation.isHidden = true }
+                }
+            }
         case "app-info":
             bridge.send([
                 "type": "app-info",
@@ -422,6 +443,9 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
 
     private func setFullscreen(_ on: Bool) {
         fullscreen = on
+        nativeNavigation.isHidden = true
+        navigationState = [:]
+        webView.evaluateJavaScript("window.__iosNativeNavSuspend && window.__iosNativeNavSuspend(\(on));")
         // Landscape for the player only with the whole screen; beside another app, the window stays as it is.
         let turns = on && ownsScreen
         AppDelegate.orientations = turns ? .landscape : .allButUpsideDown
@@ -506,18 +530,25 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         // A loaded page learns where the status column is again.
         (webView as? FullBleedWebView)?.applyColumn()
+        let enabled = UserDefaults.standard.object(forKey: "liquidGlassEnabled") as? Bool ?? true
+        webView.evaluateJavaScript("window.__iosLiquidGlass && window.__iosLiquidGlass.sync(\(enabled));")
+        webView.evaluateJavaScript("window.__iosNativeNavSuspend && window.__iosNativeNavSuspend(\(fullscreen));")
     }
 
     func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
+        navigationState = [:]
+        nativeNavigation.update(navigationState, fullscreen: true)
         bridge.pageLoading()
         linksReady = false
         stuckSince = nil
         stuckOffered = false
         player?.pageLoading()
         if fullscreen { setFullscreen(false) }
+        webView.evaluateJavaScript("window.__iosNativeNavSuspend && window.__iosNativeNavSuspend(true);")
     }
 
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
+        nativeNavigation.isHidden = true
         AppLog.warn("app", "the page's process ended; loading it again")
         player?.pageLoading()
         webView.reload()
