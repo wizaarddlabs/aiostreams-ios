@@ -35,6 +35,10 @@ Questions, help and release announcements: **[join the Discord](https://discord.
 
 The iPhone and iPad app resizes: Split View and Slide Over on iPad, and iPhone Duo's inner and outer displays and Split View. To use all of the Duo's inner display, it needs building with Xcode 27.1 or later: the workflow builds on GitHub's `xcode-27` runner image for that, and Run workflow can still choose `macos-26`.
 
+When the web app uses its mobile navigation bar, iOS mirrors it with native controls: Liquid Glass on iOS 26 and later, and a material blur on iOS 18. The web app still owns the pages, selected item, account menu and bar visibility; its other navigation layouts remain unchanged. The native bar leaves the player in fullscreen. The web user picker receives a frosted treatment; it remains the web app's own picker, including its authentication flows, not Nuvio's native profile popup. Device testing is still needed for appearance, VoiceOver and player.
+
+To test the synchronization script with the pinned upstream component, check out `web/AIOSTREAMS_REF` from AIOStreams and install `react`, `react-dom`, `esbuild` and `jsdom` outside this repository. Run `AIOSTREAMS_SOURCE=/path/to/checkout NODE_PATH=/path/to/node_modules node scripts/test-native-navigation.cjs`. This jsdom test mocks component dependencies and does not replace WebKit or device testing.
+
 The screenshots come from Apple's simulators connected to a demo server with a made-up catalogue. Every title, poster and video in them is drawn by `tools/demo-server`. To retake them, run the **Screenshots** workflow from the Actions tab, or `scripts/screenshots.sh` on a Mac.
 
 It follows the design of the official Android and desktop apps, which are a web view over a native player. Their source is public under AGPL-3.0, so this port builds from that source rather than from the APK.
