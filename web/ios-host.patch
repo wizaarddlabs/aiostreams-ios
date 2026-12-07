@@ -1040,3 +1040,34 @@ index 7bb3d1f1..c3c54e74 100644
 +#: src/app/settings/about.tsx
 +msgid "iOS app"
 +msgstr "iOS 应用"
+diff --git a/packages/web/src/app/settings/theme.tsx b/packages/web/src/app/settings/theme.tsx
+--- a/packages/web/src/app/settings/theme.tsx
++++ b/packages/web/src/app/settings/theme.tsx
+@@ -37,3 +37,19 @@
++
++type IOSGlass = { enabled: boolean | null; set: (value: boolean) => void };
++const iosGlass = () => (window as Window & { __iosLiquidGlass?: IOSGlass }).__iosLiquidGlass;
++const subscribeIOSGlass = (change: () => void) => {
++  window.addEventListener('ios-liquid-glass-change', change);
++  return () => window.removeEventListener('ios-liquid-glass-change', change);
++};
++
++function IOSGlassSwitch() {
++  const enabled = React.useSyncExternalStore(subscribeIOSGlass, () => iosGlass()?.enabled ?? null, () => null);
++  if (enabled === null) return null;
++  return <Switch side="right" label={t`iOS Liquid Glass navigation`}
++    help={t`Use native navigation and glass surfaces on this device.`}
++    value={enabled} onValueChange={(value) => iosGlass()?.set(value)} />;
++}
++
+ /** The presets' names, which the shared palette keeps in English. */
+ const presetName = (name: string) =>
+   ({
+@@ -184,6 +200,7 @@ export function ThemeSection() {
+         />
+       </SettingsCard>
+       <SettingsCard name="glass" title={t`Glass`} holds="device">
++        <IOSGlassSwitch />
+         <Select
+           label={t`Glass surface`}
+           help={t`What the navigation, and glass panels over the artwork, sit on: the app's own colour, or glass that shows the page through it. Liquid glass also bends what's behind the navigation's edges, which costs more on a slow device.`}
