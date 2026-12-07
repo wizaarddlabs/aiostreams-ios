@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.14.0",
+          "date": "2026-12-07T16:10:31Z",
+          "localizedDescription": "What's new\r\n\r\niPhone & iPad\r\n- Liquid glass. Settings → Theme → Glass surface now has a Liquid glass option beside Frosted and Solid. It's clear glass, lit along its edges, rather than frosted.\r\n- Native Liquid glass tab bar (iOS 26). With Liquid glass chosen, the bottom bar is drawn as the system's own glass, which bends what's behind it like Apple's apps. It slides down out of the way as you scroll and back up when you scroll up.\r\n- Glass everywhere else too. Menus, popovers, sheets, settings cards, tab groups and pill tabs all turn to clear glass with Liquid glass on.\r\n- AirPlay with picture for more titles. AV1, VP9, VC-1 and other titles your device decodes itself used to send only sound to an AirPlay TV. They're now re-encoded on the fly so the picture goes too.\r\n\r\nApple TV\r\n- A new Discover page, laid out like the web app's:\r\n  - the catalog's name with its type beside it, and a title count;\r\n  - Movies, Shows and Collections tabs;\r\n  - a catalog picker, and the catalog's genres (as pills, or a picker when there are many);\r\n  - All and Unwatched filters, plus more filters and sorts on a plain Jellyfin server;\r\n  - a poster grid with watched checkmarks and progress bars that loads more as you scroll;\r\n  - it reopens the catalog you last browsed.\r\n\r\nBoth\r\n- AetherEngine 7.79.0, the playback engine.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.14.0/AIOStreams-tvOS.ipa",
+          "size": 18815126,
+          "minOSVersion": "18.0",
+          "sha256": "52765c87acf0db24c7ee9d864dbc77929fc7c804c08a223300fff98c40543d73"
+        },
+        {
           "version": "0.13.0",
           "date": "2026-12-07T02:23:30Z",
           "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Multiple servers. Change server now opens a Choose a server screen with a card for each server you've connected to. Each card shows the server's logo, name, address and who's signed in. Every server keeps its own sign-in, so switching doesn't make you sign in again. Use Add a server to connect another one. Hold Select on a card to sign out of that server or remove it. Your current server carries over from the last version, and you stay signed in.\r\n- Torrent versions play directly on the Apple TV, through AIOStreams' streaming engine (the same one behind usenet playback in v0.12.0). It's off by default: turn on Play torrent versions in Settings → Playback → Streaming on this device. You'll be warned first that peers can see your IP address unless your router uses a VPN.\r\n- Upload while playing sets how much the Apple TV uploads to other peers, from nothing (the default) to no limit.\r\n- When a torrent holds several files, the server picks the right one for the episode or film. If it can't, the largest file plays.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.13.0/AIOStreams-tvOS.ipa",
           "size": 18238094,
-          "minOSVersion": "18.0",
-          "sha256": "1f356ec16f70ee1cb109fd2e37ba19c0171a2b747540759dac901db2cb571153"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.12.0",
