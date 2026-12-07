@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.13.0",
+          "date": "2026-12-07T02:23:30Z",
+          "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Multiple servers. Change server now opens a Choose a server screen with a card for each server you've connected to. Each card shows the server's logo, name, address and who's signed in. Every server keeps its own sign-in, so switching doesn't make you sign in again. Use Add a server to connect another one. Hold Select on a card to sign out of that server or remove it. Your current server carries over from the last version, and you stay signed in.\r\n- Torrent versions play directly on the Apple TV, through AIOStreams' streaming engine (the same one behind usenet playback in v0.12.0). It's off by default: turn on Play torrent versions in Settings → Playback → Streaming on this device. You'll be warned first that peers can see your IP address unless your router uses a VPN.\r\n- Upload while playing sets how much the Apple TV uploads to other peers, from nothing (the default) to no limit.\r\n- When a torrent holds several files, the server picks the right one for the episode or film. If it can't, the largest file plays.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.13.0/AIOStreams.ipa",
+          "size": 23220282,
+          "minOSVersion": "18.0",
+          "sha256": "cb059a2346ed1b9beaba53aaad1adb5d0e657e0a80bdb06e359ef2d35c1f1a62"
+        },
+        {
           "version": "0.12.0",
           "date": "2026-12-06T22:37:17Z",
           "localizedDescription": "tvOS\r\n\r\nNew\r\n- Usenet on Apple TV. AIOStreams' own engine (v1.2.5) now runs inside the Apple TV app too. Usenet versions are listed and stream straight from the usenet servers in your configuration, without the server streaming them. You can turn this off under Settings → Playback → Streaming on this device.\r\n  - A release with several files plays the one your server picks for the episode or film.\r\n  - Torrents still aren't listed on Apple TV.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.12.0/AIOStreams.ipa",
           "size": 23220284,
-          "minOSVersion": "18.0",
-          "sha256": "516d5db307f505787b50d8341b904ce5771b8fbf8f9c71a00c5a3d7512bdbd22"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.11.0",
