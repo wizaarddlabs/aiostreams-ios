@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.16.0",
+          "date": "2026-12-07T20:13:26Z",
+          "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Landscape collection cards: collections with landscape artwork now show as wide cards in their full artwork, as in the official app, instead of being cropped into posters. A row or grid switches to wide cards when most of its titles have landscape art, and its \"See all\" card matches.\r\n- Square artwork: titles with square artwork now get square cards.\r\n\r\nPlayback (iPhone, iPad and Apple TV)\r\n- AetherEngine 7.79.1:\r\n  - faster upscaling, with the same picture as before;\r\n  - deinterlacing about 40% faster.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.16.0/AIOStreams.ipa",
+          "size": 23778648,
+          "minOSVersion": "18.0",
+          "sha256": "129f12ef7d50099dcba87c5c21ddab0be58bdb54ba62d962deee2ac3d2aa377d"
+        },
+        {
           "version": "0.15.0",
           "date": "2026-12-07T17:30:47Z",
           "localizedDescription": "What's new\r\n\r\niPhone & iPad\r\n- Latest AIOStreams web app.\r\n  - Continue watching and Next up are one row by default. You can turn this off in settings.\r\n  - Drop show in the menu of Next up's episodes takes a show off Next up for good.\r\n  - Community site: add custom CSS, quick filter packs, templates and formatters from the AIOStreams community site.\r\n\r\nApple TV\r\n- Continue watching and Next up are one row by default, on the home screen and in the Top Shelf, as in the web app. Settings → Merge continue watching and next up turns it off.\r\n- Drop show: hold Select on a Next up episode to drop its show from Next up. This needs a server that supports it.\r\n\r\nBoth\r\n- AIOStreams engine v1.2.6: usenet releases with articles posted out of order now stream correctly.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.15.0/AIOStreams.ipa",
           "size": 23775080,
-          "minOSVersion": "18.0",
-          "sha256": "d539f207f268d94bb91e61c03c93050efd35a1cca0c2851c5711414076e2a557"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.14.0",
