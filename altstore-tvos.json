@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.1",
+          "date": "2026-12-08T05:02:36Z",
+          "localizedDescription": "What's fixed\r\n\r\nApple TV\r\n- Collections in Discover: the wide collection cards no longer spill under the sidebar, which used to push the page's title, tabs and filters off the left edge. The grid now fits the space the page gives it, still 5, 4 or 3 across depending on poster size.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.1/AIOStreams-tvOS.ipa",
+          "size": 18830329,
+          "minOSVersion": "18.0",
+          "sha256": "924f3ea21176988006ad13e2d2c962df73af4b8f4e9e38230b11149d8507f0f3"
+        },
+        {
           "version": "0.17.0",
           "date": "2026-12-08T03:31:35Z",
           "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Show on home: Home now follows each catalog's Home setting, as in the official app. A catalog with Home turned off (for example in AIOMetadata) no longer gets a row on Home but stays in Discover. You can still pick it for the Featured titles at the top of Home.\r\n- Collection grid: landscape grids such as Collections in Discover now fill the page with 4 cards across, as in the official app. Like there, it's 5 across with small posters and 3 with large.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.0/AIOStreams-tvOS.ipa",
           "size": 18829305,
-          "minOSVersion": "18.0",
-          "sha256": "054a136644a0aeadd70b8a11dc5d0b2035646f981aaa4c0f3ccca73401be2ca5"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.16.0",
