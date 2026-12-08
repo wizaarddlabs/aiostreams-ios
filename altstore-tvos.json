@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.3",
+          "date": "2026-12-08T16:11:21Z",
+          "localizedDescription": "What's fixed\r\n\r\nApple TV\r\n- Collections in Discover: the wide collection cards no longer spill under the sidebar or push the page's title, tabs and filters off the left edge. The grid now fills the space beside the sidebar: 5, 4 or 3 across depending on poster size.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.3/AIOStreams-tvOS.ipa",
+          "size": 18838224,
+          "minOSVersion": "18.0",
+          "sha256": "4ff1de307d23c0aecc7392f6953d2d4b4ee6224e64b20ca04d328d43a93530ba"
+        },
+        {
           "version": "0.17.2",
           "date": "2026-12-08T13:42:37Z",
           "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Custom CSS for poster text: the TV app now follows Custom CSS rules (Settings > Theme) that hide the text under poster cards. For example:\r\n\r\n  css\r\n  [data-ui=\"poster-card\"][data-type=\"BoxSet\"][data-shape=\"landscape\"] [data-ui=\"poster-card-text\"] {\r\n    display: none;\r\n  }\r\n  \r\n\r\n  This hides the names under landscape collection cards on the TV, as it already did on iPhone and iPad.\r\n  - What can be hidden: the title and year together, or just one of them.\r\n  - Which cards: by type, shape, watched, favourite or in progress.\r\n\r\n  The TV app is built natively, so it doesn't apply any other CSS.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.2/AIOStreams-tvOS.ipa",
           "size": 18836750,
-          "minOSVersion": "18.0",
-          "sha256": "bab3225dca281dbb92cfdf62e73a0956d4e8da8311c44e494a66c43114a9ea02"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.1",
