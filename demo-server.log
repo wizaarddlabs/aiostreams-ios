@@ -1,0 +1,1110 @@
+demo server on http://127.0.0.1:8096/jellyfin
+GET /jellyfin/System/Info/Public
+GET /jellyfin/System/Info/Public
+GET /jellyfin/Users/Public
+GET /jellyfin/QuickConnect/Enabled
+GET /jellyfin/Users/userjordan0000000000000000000000/Images/Primary?fillHeight=240&quality=90&tag=a1
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=240&quality=90&tag=a1
+GET /jellyfin/Users/usersam0000000000000000000000000/Images/Primary?fillHeight=240&quality=90&tag=a1
+GET /jellyfin/Users/userkids000000000000000000000000/Images/Primary?fillHeight=240&quality=90&tag=a1
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Items/showbonanza000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/collectionblenderopenmovies00000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectioncarygrant0000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionbusterkeaton0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionsilenthorror0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50107)
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50108)
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50109)
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50442)
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50445)
+Traceback (most recent call last):
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50443)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50444)
+Traceback (most recent call last):
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+Traceback (most recent call last):
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+ConnectionResetError: [Errno 54] Connection reset by peer
+Exception occurred during processing of request from ('127.0.0.1', 50446)
+----------------------------------------
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Traceback (most recent call last):
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items?Ids=showcaminandes000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Genres,Overview,People,Taglines,Status,RemoteTrailers,ProviderIds&Ids=showcaminandes000000000000000000&userId=useralex0000000000000000000
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Logo?maxWidth=1248&quality=90&tag=l1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Primary?fillHeight=672&quality=90&tag=p1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=360&quality=90&tag=b1
+GET /jellyfin/Items/showcaminandes000000000000000000/Similar?Limit=12&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?Limit=1&SeriesId=showcaminandes000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items/showbonanza000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Shows/showcaminandes000000000000000000/Seasons?userId=useralex000000000000000000000000
+GET /jellyfin/Shows/showcaminandes000000000000000000/Episodes?Fields=Overview&SeasonId=seasoncaminandes1000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes13000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes11000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/System/Info/Public
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50773)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 397, in do_GET
+    return self._json({"ServerName": "Demo Server", "Version": "10.10.0", "Id": SERVER_ID,
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       "ProductName": "Jellyfin Server", "StartupWizardCompleted": True,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       "aiostreams": {"features": {}}})
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 359, in _json
+    self._send(status, json.dumps(value).encode())
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Users/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/collectionbusterkeaton0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectioncarygrant0000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionblenderopenmovies00000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionsilenthorror0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50788)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50791)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50792)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50793)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50795)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items?Ids=moviesintel000000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Genres,Overview,People,Taglines,Status,RemoteTrailers,ProviderIds&Ids=moviesintel000000000000000000000&userId=useralex0000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=672&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1248&quality=90&tag=l1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=360&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Similar?Limit=12&userId=useralex000000000000000000000000
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviethegeneral00000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/collectioncarygrant0000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionblenderopenmovies00000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionbusterkeaton0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionsilenthorror0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50918)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50919)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50920)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50921)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50922)
+Traceback (most recent call last):
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items?Ids=moviesintel000000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=540&quality=90&tag=b1
+POST /jellyfin/Items/moviesintel000000000000000000000/PlaybackInfo?userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=360&quality=90&tag=b1
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=360&quality=90&tag=b1
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/Users/Public
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes13000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51040)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51041)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51042)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51043)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items?Ids=moviesintel000000000000000000000&userId=useralex000000000000000000000000
+POST /jellyfin/Items/moviesintel000000000000000000000/PlaybackInfo?userId=useralex000000000000000000000000
+POST /jellyfin/Items/moviesintel000000000000000000000/PlaybackInfo?userId=useralex000000000000000000000000
+GET /jellyfin/DisplayPreferences/aiostreams-web-tracks?client=aiostreams-web-tracks&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1000&quality=90&tag=l1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1000&quality=90&tag=l1
+GET /jellyfin/Items?Fields=Overview,Chapters,Trickplay&Ids=moviesintel000000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/MediaSegments/moviesintel000000000000000000000?userId=useralex000000000000000000000000
+GET /jellyfin/Videos/moviesintel000000000000000000000/stream?ApiKey=demo-token&MediaSourceId=src0moviesintel00000000000000000&static=true
+GET /jellyfin/Videos/moviesintel000000000000000000000/stream?ApiKey=demo-token&MediaSourceId=src0moviesintel00000000000000000&static=true
+POST /jellyfin/Sessions/Playing
+POST /jellyfin/Items/moviesintel000000000000000000000/PlaybackInfo?userId=useralex000000000000000000000000
+GET /jellyfin/Videos/moviesintel000000000000000000000/src0moviesintel00000000000000000/Subtitles/2/0/Stream.srt
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+POST /jellyfin/Sessions/Playing/Progress
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/Users/Public
+GET /jellyfin/QuickConnect/Enabled
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51197)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 442, in do_GET
+    return self._send(200, body, "image/png" if kind == "logo" else "image/jpeg")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Users/Me
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/QuickConnect/Enabled
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51298)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 397, in do_GET
+    return self._json({"ServerName": "Demo Server", "Version": "10.10.0", "Id": SERVER_ID,
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       "ProductName": "Jellyfin Server", "StartupWizardCompleted": True,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       "aiostreams": {"features": {}}})
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 359, in _json
+    self._send(status, json.dumps(value).encode())
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/runner/work/aiostreams-ios/aiostreams-ios/tools/demo-server/server.py", line 356, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 842, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+GET /jellyfin/Users/Public
+GET /jellyfin/QuickConnect/Enabled
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Items/moviecosmoslaundromat00000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviebigbuckbunny000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/moviehisgirlfriday00000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movienightofthelivingdead0000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/movietearsofsteel000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes13000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Users/Me
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Items?Ids=epcaminandes12000000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Logo?maxWidth=1000&quality=90&tag=l1
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/System/Info/Public
+POST /jellyfin/Users/AuthenticateByName
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/System/Info/Public
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Users/useralex000000000000000000000000/Images/Primary?fillHeight=96&quality=90
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Movie&Limit=24&ParentId=viewmovies0000000000000000000000&Recursive=true&userId=useralex00000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=Series&Limit=24&ParentId=viewshows00000000000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/UserItems/Resume?Limit=24&MediaTypes=Video&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/NextUp?EnableResumable=false&Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Shows/Upcoming?Limit=24&userId=useralex000000000000000000000000
+GET /jellyfin/Items?Fields=Overview,Genres&IncludeItemTypes=BoxSet&Limit=24&ParentId=viewcollections00000000000000000&Recursive=true&userId=useralex0000000000000000
+GET /jellyfin/Items/showcaminandes000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/showbonanza000000000000000000000/Images/Primary?fillHeight=756&quality=90&tag=p1
+GET /jellyfin/Items/epcaminandes12000000000000000000/Images/Primary?fillHeight=513&quality=90&tag=p1
+GET /jellyfin/Items/moviecharade00000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Backdrop/0?fillHeight=1080&quality=90&tag=b1
+GET /jellyfin/Items/moviesintel000000000000000000000/Images/Logo?maxWidth=1152&quality=90&tag=l1
+GET /jellyfin/DisplayPreferences/aiostreams-web?client=aiostreams-web&userId=useralex000000000000000000000000
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+GET /jellyfin/Users/Me
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/Items?Ids=viewcollections00000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/UserViews?userId=useralex000000000000000000000000
+GET /jellyfin/Genres?ParentId=viewcollections00000000000000000&userId=useralex000000000000000000000000
+GET /jellyfin/Items?EnableTotalRecordCount=true&IncludeItemTypes=BoxSet&Limit=60&ParentId=viewcollections00000000000000000&Recursive=true&StartIndex=0&userId=useral
+GET /jellyfin/Items/collectionsilenthorror0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionblenderopenmovies00000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectioncarygrant0000000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/Items/collectionbusterkeaton0000000000/Images/Thumb?fillHeight=513&quality=90&tag=t1
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
+GET /jellyfin/socket?ApiKey=demo-token&deviceId=617670FD-F93A-44F7-A45B-6473C98F8B7F
+POST /jellyfin/Sessions/Capabilities/Full
