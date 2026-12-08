@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.0",
+          "date": "2026-12-08T03:31:35Z",
+          "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Show on home: Home now follows each catalog's Home setting, as in the official app. A catalog with Home turned off (for example in AIOMetadata) no longer gets a row on Home but stays in Discover. You can still pick it for the Featured titles at the top of Home.\r\n- Collection grid: landscape grids such as Collections in Discover now fill the page with 4 cards across, as in the official app. Like there, it's 5 across with small posters and 3 with large.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.0/AIOStreams-tvOS.ipa",
+          "size": 18829305,
+          "minOSVersion": "18.0",
+          "sha256": "054a136644a0aeadd70b8a11dc5d0b2035646f981aaa4c0f3ccca73401be2ca5"
+        },
+        {
           "version": "0.16.0",
           "date": "2026-12-07T20:13:26Z",
           "localizedDescription": "What's new\r\n\r\nApple TV\r\n- Landscape collection cards: collections with landscape artwork now show as wide cards in their full artwork, as in the official app, instead of being cropped into posters. A row or grid switches to wide cards when most of its titles have landscape art, and its \"See all\" card matches.\r\n- Square artwork: titles with square artwork now get square cards.\r\n\r\nPlayback (iPhone, iPad and Apple TV)\r\n- AetherEngine 7.79.1:\r\n  - faster upscaling, with the same picture as before;\r\n  - deinterlacing about 40% faster.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.16.0/AIOStreams-tvOS.ipa",
           "size": 18830075,
-          "minOSVersion": "18.0",
-          "sha256": "bfb085a922320bee54c13c5ea0c285c00046ced8e165a2d6b39fe622d7ce1afe"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.15.0",
