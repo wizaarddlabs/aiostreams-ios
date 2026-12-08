@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.4",
+          "date": "2026-12-08T19:14:48Z",
+          "localizedDescription": "Apple TV\r\n- Loading screen: before a title starts playing, the player shows the same loading screen as the official app. It has the title's dimmed backdrop, its logo, the episode underneath (for example \"S01E02 · Gran Dillama\") and a thin loading bar. It fades away when playback begins. If the stream stalls later, the usual spinner shows instead.\r\n- Collections in Discover: choosing Collections no longer pushes the page under the sidebar or off the right edge. The cards now share the width beside the sidebar: 5 across for small posters, 4 for medium and 3 for large.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.4/AIOStreams-tvOS.ipa",
+          "size": 18852525,
+          "minOSVersion": "18.0",
+          "sha256": "6670d5edf97f4e866949cd08b9c221df1fb8e60ca5b47ff95e8f3f81009cc2a6"
+        },
+        {
           "version": "0.17.3",
           "date": "2026-12-08T16:11:21Z",
           "localizedDescription": "What's fixed\r\n\r\nApple TV\r\n- Collections in Discover: the wide collection cards no longer spill under the sidebar or push the page's title, tabs and filters off the left edge. The grid now fills the space beside the sidebar: 5, 4 or 3 across depending on poster size.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.3/AIOStreams-tvOS.ipa",
           "size": 18838224,
-          "minOSVersion": "18.0",
-          "sha256": "4ff1de307d23c0aecc7392f6953d2d4b4ee6224e64b20ca04d328d43a93530ba"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.2",
