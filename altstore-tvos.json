@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.5",
+          "date": "2026-12-09T01:16:46Z",
+          "localizedDescription": "Apple TV\r\n- Instant loading screen: pressing Play now opens the title's loading screen straight away, with its backdrop, logo and loading bar. The app finds the stream behind it, so the \"Finding a version…\" note at the bottom of the page no longer shows first. If there's nothing to play straight away, the versions list opens instead. Press Back to leave before playback starts.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.5/AIOStreams-tvOS.ipa",
+          "size": 18882986,
+          "minOSVersion": "18.0",
+          "sha256": "c07e378ae3180789d2c41793c70214d541c1cca6a55519e5d3ba285822d85b1a"
+        },
+        {
           "version": "0.17.4",
           "date": "2026-12-08T19:14:48Z",
           "localizedDescription": "Apple TV\r\n- Loading screen: before a title starts playing, the player shows the same loading screen as the official app. It has the title's dimmed backdrop, its logo, the episode underneath (for example \"S01E02 · Gran Dillama\") and a thin loading bar. It fades away when playback begins. If the stream stalls later, the usual spinner shows instead.\r\n- Collections in Discover: choosing Collections no longer pushes the page under the sidebar or off the right edge. The cards now share the width beside the sidebar: 5 across for small posters, 4 for medium and 3 for large.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.4/AIOStreams-tvOS.ipa",
           "size": 18852525,
-          "minOSVersion": "18.0",
-          "sha256": "6670d5edf97f4e866949cd08b9c221df1fb8e60ca5b47ff95e8f3f81009cc2a6"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.3",
