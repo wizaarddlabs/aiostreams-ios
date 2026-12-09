@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.6",
+          "date": "2026-12-09T01:51:04Z",
+          "localizedDescription": "Apple TV\r\n- Loading screen everywhere: the \"Finding a version…\" note no longer appears. The title's loading screen shows from the moment you press Play until the stream starts, including in a watch party and when moving on to the next episode in the player.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.6/AIOStreams.ipa",
+          "size": 23778652,
+          "minOSVersion": "18.0",
+          "sha256": "ae2fcdac04338859c91bad702e5deba19b469560b5fc892a7e93dcd8603a6dce"
+        },
+        {
           "version": "0.17.5",
           "date": "2026-12-09T01:16:46Z",
           "localizedDescription": "Apple TV\r\n- Instant loading screen: pressing Play now opens the title's loading screen straight away, with its backdrop, logo and loading bar. The app finds the stream behind it, so the \"Finding a version…\" note at the bottom of the page no longer shows first. If there's nothing to play straight away, the versions list opens instead. Press Back to leave before playback starts.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.5/AIOStreams.ipa",
           "size": 23778651,
-          "minOSVersion": "18.0",
-          "sha256": "7763a92d9f28b923f3978be5da4897f169cd620a20c15db9e20f8535cfea095c"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.4",
