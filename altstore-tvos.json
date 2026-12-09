@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.9",
+          "date": "2026-12-09T21:28:35Z",
+          "localizedDescription": "Apple TV\r\n- Custom CSS: the Apple TV app now applies the web app's Custom CSS. Your own CSS, the CSS items you turned on in Settings → Theme, and the server's CSS apply in the same order as on the web.\r\n  - Rules can hide things, and change colours, opacity, rounded corners and filters such as greyscale and blur. Rows, posters, wide cards, the featured banner, title pages, episodes, the cast, the navigation and the version list all take them.\r\n  - Theme variables change the app's colours, so --background, --paper, --ring, --brand and the gray and brand shades work, including the \"True black\" example.\r\n  - @media rules apply as they do in the web app on a TV, and html[data-tv], data-nav and html.playing work as on the web.\r\n  - Some things only a browser can draw aren't supported, such as ::before and ::after content, :has() and sizes or spacing. A rule that uses them is skipped, and the rest of your CSS still applies.\r\n- Background colour: the Background colour in Settings → Theme now shades panels and text as it does in the web app.\r\n- Black icon: the app icon and Top Shelf picture are now on black, as the official apps have them.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.9/AIOStreams-tvOS.ipa",
+          "size": 19095968,
+          "minOSVersion": "18.0",
+          "sha256": "36d7d029ab863d0b6a4b503d90fa80ef0bf16bd1db710842de6b3f5a7706af8e"
+        },
+        {
           "version": "0.17.8",
           "date": "2026-12-09T17:38:22Z",
           "localizedDescription": "Apple TV\r\n- Starting playback: a new section in Settings → Playback, matching the web app's. It is saved on this Apple TV only.\r\n  - Try the next version when one doesn't start (on by default): if a version stops partway, or keeps buffering for 15 seconds, it is opened again once from where it stopped. If that fails too, or a version doesn't load at all, the next version in the list plays from the same point. Versions that already failed are skipped. This doesn't apply to Live TV, trailers or watch parties.\r\n  - Versions starting at once: when a version is slow to start, the next one starts beside it, and the first to be ready plays. A version from an addon's link counts as ready once the addon has found the file, which can add it to your debrid service. Links that return an error, or a small clip instead of the file, are skipped.\r\n  - Start the next after: how long to wait before starting another version alongside a slow one.\r\n  - Wait for the one chosen: how long a later version that is ready waits for an earlier one still starting.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.8/AIOStreams-tvOS.ipa",
           "size": 18986257,
-          "minOSVersion": "18.0",
-          "sha256": "898b3b4f0a4c42b3e9429efc3de49ba3f672e40da50f0ad3bf30099ead5138cd"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.6",
