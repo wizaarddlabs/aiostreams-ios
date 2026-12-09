@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.17.8",
+          "date": "2026-12-09T17:38:22Z",
+          "localizedDescription": "Apple TV\r\n- Starting playback: a new section in Settings → Playback, matching the web app's. It is saved on this Apple TV only.\r\n  - Try the next version when one doesn't start (on by default): if a version stops partway, or keeps buffering for 15 seconds, it is opened again once from where it stopped. If that fails too, or a version doesn't load at all, the next version in the list plays from the same point. Versions that already failed are skipped. This doesn't apply to Live TV, trailers or watch parties.\r\n  - Versions starting at once: when a version is slow to start, the next one starts beside it, and the first to be ready plays. A version from an addon's link counts as ready once the addon has found the file, which can add it to your debrid service. Links that return an error, or a small clip instead of the file, are skipped.\r\n  - Start the next after: how long to wait before starting another version alongside a slow one.\r\n  - Wait for the one chosen: how long a later version that is ready waits for an earlier one still starting.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.8/AIOStreams.ipa",
+          "size": 23811765,
+          "minOSVersion": "18.0",
+          "sha256": "7e4df7106785623b39dc00b93193aca12ed665b672666d76cd87cf2cad6cb31d"
+        },
+        {
           "version": "0.17.6",
           "date": "2026-12-09T01:51:04Z",
           "localizedDescription": "Apple TV\r\n- Loading screen everywhere: the \"Finding a version…\" note no longer appears. The title's loading screen shows from the moment you press Play until the stream starts, including in a watch party and when moving on to the next episode in the player.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.6/AIOStreams.ipa",
           "size": 23778652,
-          "minOSVersion": "18.0",
-          "sha256": "ae2fcdac04338859c91bad702e5deba19b469560b5fc892a7e93dcd8603a6dce"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.5",
