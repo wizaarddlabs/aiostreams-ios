@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.18.1",
+          "date": "2026-12-10T15:37:05Z",
+          "localizedDescription": "Apple TV\r\n- Settings no longer crashes the app. Opening Settings crashed the app straight away in v0.18.0. Settings is back to how it was in v0.17.9, so Custom CSS doesn't restyle Settings for now.\r\n- Focus styling in Custom CSS no longer crashes the app. A rule that changed how something looks only while it had focus could crash the app. Focus now changes only colours, corners and filters.\r\n- Crash reports. If the app crashes, it keeps a record of what it was doing. The next time you open it and sign in, it asks whether to send that report to your server's logs, where it helps track down the problem.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.1/AIOStreams.ipa",
+          "size": 23811066,
+          "minOSVersion": "18.0",
+          "sha256": "272f368cf63bfea15ec2bd67b097d6c2d53a33e4dabc31f55a21fdc62e103a41"
+        },
+        {
           "version": "0.18.0",
           "date": "2026-12-10T01:28:42Z",
           "localizedDescription": "Apple TV\r\n- More of the app takes Custom CSS: rules written for the web app now also reach the player, Live TV, the calendar, settings and more, by the same data-ui names and attributes as on the web.\r\n  - Player: the top and bottom bars, each button by its data-name, the timeline, and the subtitle, audio and speed menus. Also the episode and chapter lists, skip buttons, the next-episode and \"still watching\" cards, and the loading screen. Rules for html.playing apply while a video plays.\r\n  - Live TV: channel rows, the group and Guide/Channels pills, and the day picker. In the guide, the times, channels, rows, the now line and each programme, which is marked when it's on now, can be watched from the start, or has a reminder.\r\n  - Calendar and Activity: the month buttons, the grid with today marked, the day list and each day of activity.\r\n  - Discover and search: the catalog's label and count, the catalog and genre pickers, genre and type pills, and search results.\r\n  - Settings: the tabs, the page heading, and each card with its title, description and rows. Cards are named after their English titles.\r\n  - Elsewhere: card previews, page titles, the sign-in screens, watch parties and person pages.\r\n- Card menu: Custom CSS can remove items from a card's menu, such as [data-ui='item-menu'] [data-name='favourite'] { display: none; }.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.0/AIOStreams.ipa",
           "size": 23811062,
-          "minOSVersion": "18.0",
-          "sha256": "127a60ed7eb4148064d189d1897ca43eeba67e72757f25026c7be3bcf0aa1d16"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.9",
