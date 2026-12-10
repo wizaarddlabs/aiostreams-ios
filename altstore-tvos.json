@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.18.2",
+          "date": "2026-12-10T17:34:25Z",
+          "localizedDescription": "Both apps\r\n- Usenet streaming: the streaming engine is updated to v1.2.8. Usenet streams load faster, especially when you seek or the player jumps around in the file:\r\n  - parts of the file that arrive after the player stopped waiting for them are kept, so they don't have to be fetched again;\r\n  - connections stuck fetching parts nobody needs any more are closed, so they're free for the parts you're waiting on;\r\n  - checks on a file's parts aren't repeated for each reader.\r\n- Player engine: AetherEngine is updated to 7.81.0.\r\n  - Some Dolby Atmos (E-AC-3) tracks that played silent now play in 5.1.\r\n  - A recording that's still being written can now play.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.2/AIOStreams-tvOS.ipa",
+          "size": 19258035,
+          "minOSVersion": "18.0",
+          "sha256": "cd67e62c7574da3729afa8f14de557d927c6e581f0430f00d8d5e5284c1817da"
+        },
+        {
           "version": "0.18.1",
           "date": "2026-12-10T15:37:05Z",
           "localizedDescription": "Apple TV\r\n- Settings no longer crashes the app. Opening Settings crashed the app straight away in v0.18.0. Settings is back to how it was in v0.17.9, so Custom CSS doesn't restyle Settings for now.\r\n- Focus styling in Custom CSS no longer crashes the app. A rule that changed how something looks only while it had focus could crash the app. Focus now changes only colours, corners and filters.\r\n- Crash reports. If the app crashes, it keeps a record of what it was doing. The next time you open it and sign in, it asks whether to send that report to your server's logs, where it helps track down the problem.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.1/AIOStreams-tvOS.ipa",
           "size": 19201524,
-          "minOSVersion": "18.0",
-          "sha256": "1ac0b455d2b8e68e161ed69e62a6cc8baf32dfcb0fb3a5a8b83c4d10f99ef182"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.18.0",
