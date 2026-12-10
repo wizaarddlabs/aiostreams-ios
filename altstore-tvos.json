@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.18.0",
+          "date": "2026-12-10T01:28:42Z",
+          "localizedDescription": "Apple TV\r\n- More of the app takes Custom CSS: rules written for the web app now also reach the player, Live TV, the calendar, settings and more, by the same data-ui names and attributes as on the web.\r\n  - Player: the top and bottom bars, each button by its data-name, the timeline, and the subtitle, audio and speed menus. Also the episode and chapter lists, skip buttons, the next-episode and \"still watching\" cards, and the loading screen. Rules for html.playing apply while a video plays.\r\n  - Live TV: channel rows, the group and Guide/Channels pills, and the day picker. In the guide, the times, channels, rows, the now line and each programme, which is marked when it's on now, can be watched from the start, or has a reminder.\r\n  - Calendar and Activity: the month buttons, the grid with today marked, the day list and each day of activity.\r\n  - Discover and search: the catalog's label and count, the catalog and genre pickers, genre and type pills, and search results.\r\n  - Settings: the tabs, the page heading, and each card with its title, description and rows. Cards are named after their English titles.\r\n  - Elsewhere: card previews, page titles, the sign-in screens, watch parties and person pages.\r\n- Card menu: Custom CSS can remove items from a card's menu, such as [data-ui='item-menu'] [data-name='favourite'] { display: none; }.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.0/AIOStreams-tvOS.ipa",
+          "size": 19231910,
+          "minOSVersion": "18.0",
+          "sha256": "fafe66247641edb89b958082d314a7d0e3781f288659c8a99eb68eb9f33a6cee"
+        },
+        {
           "version": "0.17.9",
           "date": "2026-12-09T21:28:35Z",
           "localizedDescription": "Apple TV\r\n- Custom CSS: the Apple TV app now applies the web app's Custom CSS. Your own CSS, the CSS items you turned on in Settings → Theme, and the server's CSS apply in the same order as on the web.\r\n  - Rules can hide things, and change colours, opacity, rounded corners and filters such as greyscale and blur. Rows, posters, wide cards, the featured banner, title pages, episodes, the cast, the navigation and the version list all take them.\r\n  - Theme variables change the app's colours, so --background, --paper, --ring, --brand and the gray and brand shades work, including the \"True black\" example.\r\n  - @media rules apply as they do in the web app on a TV, and html[data-tv], data-nav and html.playing work as on the web.\r\n  - Some things only a browser can draw aren't supported, such as ::before and ::after content, :has() and sizes or spacing. A rule that uses them is skipped, and the rest of your CSS still applies.\r\n- Background colour: the Background colour in Settings → Theme now shades panels and text as it does in the web app.\r\n- Black icon: the app icon and Top Shelf picture are now on black, as the official apps have them.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.17.9/AIOStreams-tvOS.ipa",
           "size": 19095968,
-          "minOSVersion": "18.0",
-          "sha256": "36d7d029ab863d0b6a4b503d90fa80ef0bf16bd1db710842de6b3f5a7706af8e"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.17.8",
