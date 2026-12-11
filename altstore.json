@@ -23,13 +23,21 @@
       ],
       "versions": [
         {
+          "version": "0.18.3",
+          "date": "2026-12-11T19:34:46Z",
+          "localizedDescription": "iPhone and iPad\r\n- Streams pick up where you left off after leaving the app. If you switched away mid-stream and came back a while later, the video sat there without loading until you closed it and played it again. It now reloads at the same spot by itself, and stays paused if it was paused.\r\n- Skipping to the next episode counts as watched. If you move on from the up-next prompt before the credits finish, the episode is now marked as watched.\r\n\r\nApple TV\r\n- Custom CSS goes much further. Themes can now style:\r\n  - shadows (inner and outer), gradients, borders and different corner sizes for each corner;\r\n  - text: size, weight, italics, letter spacing, line height, alignment, underline and the number of lines;\r\n  - spacing and size: padding, margins (negative margins too), width and height.\r\n- New selectors: :has(), :focus-within, and the + and ~ sibling selectors.\r\n- @import and nested rules work, so themes written for the web app load as they are.\r\n- The TV's screens use the web app's names. The top bar, page backgrounds, home rows, title pages, the player's chapters and episodes lists, playlists and versions now use the same names as the web app, so one theme styles both. Settings isn't included yet.\r\n- Skipping to the next episode counts as watched. If you move on from the up-next prompt before the credits finish, the episode is now marked as watched.\r\n\r\nBoth apps\r\n- Streaming engine: updated to v1.2.9, which speeds up streaming.\r\n- Web app: updated to the latest upstream version, with new translations.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.3/AIOStreams.ipa",
+          "size": 23908024,
+          "minOSVersion": "18.0",
+          "sha256": "6c4ae02267cb1248a2be43e7d704001553bd17f0027e42617daef857b4554c70"
+        },
+        {
           "version": "0.18.2",
           "date": "2026-12-10T17:34:25Z",
           "localizedDescription": "Both apps\r\n- Usenet streaming: the streaming engine is updated to v1.2.8. Usenet streams load faster, especially when you seek or the player jumps around in the file:\r\n  - parts of the file that arrive after the player stopped waiting for them are kept, so they don't have to be fetched again;\r\n  - connections stuck fetching parts nobody needs any more are closed, so they're free for the parts you're waiting on;\r\n  - checks on a file's parts aren't repeated for each reader.\r\n- Player engine: AetherEngine is updated to 7.81.0.\r\n  - Some Dolby Atmos (E-AC-3) tracks that played silent now play in 5.1.\r\n  - A recording that's still being written can now play.",
           "downloadURL": "https://github.com/wizaarddlabs/aiostreams-ios/releases/download/v0.18.2/AIOStreams.ipa",
           "size": 23866654,
-          "minOSVersion": "18.0",
-          "sha256": "08066945fdb4a0cadaf350a8843d21e5cbf754d89a443feca76c57e1b4515a40"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.18.1",
