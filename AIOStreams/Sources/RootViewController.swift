@@ -531,7 +531,9 @@ final class RootViewController: UIViewController, WKNavigationDelegate, WKUIDele
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
         nativeBar.reset()
         AppLog.warn("app", "the page's process ended; loading it again")
-        player?.pageLoading()
+        // On the player's page, the page opens the title again as it loads.
+        let path = webView.url?.path ?? ""
+        player?.pageLoading(reopens: path.hasPrefix("/play/") && !path.hasPrefix("/play/trailer/"))
         webView.reload()
     }
 

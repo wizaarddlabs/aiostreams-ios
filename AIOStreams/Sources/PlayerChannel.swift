@@ -203,6 +203,8 @@ final class PlayerChannel {
 
     /// When the app left the screen with a title loaded, and where that title was.
     private var away: (since: Date, at: Double)?
+    /// Where coming back loaded the title again from, which holds until that load has played.
+    private var reopenedFrom: Double?
 
     private func wentAway() {
         away = hasMedia ? (Date(), engine.currentTime) : nil
@@ -225,6 +227,7 @@ final class PlayerChannel {
         if engine.state != .playing { wantsPaused = true }
         AppLog.info("player", "back after \(Int(gone))s with the title still; loading it again at \(Int(position))s")
         message["startMs"] = live ? 0 : JSON.finite(max(position, 0) * 1000)
+        reopenedFrom = position
         load(message)
     }
 
@@ -395,7 +398,9 @@ final class PlayerChannel {
     /// False for a message that isn't the player's.
     func handle(_ type: String, _ message: [String: Any]) -> Bool {
         switch type {
-        case "player-load": load(message)
+        case "player-load":
+            reopenedFrom = nil
+            load(resumed(message))
         case "player-stop": stop()
         case "player-set": change(message)
         case "player-seek":
@@ -468,9 +473,34 @@ final class PlayerChannel {
     }
 
     /// A page that loads again never owns the video the last one started.
-    func pageLoading() {
+    /// - Parameter reopens: the page loads again on the player's own page, which opens the
+    ///   title again by itself, from where it was first started. It starts where it was instead.
+    func pageLoading(reopens: Bool = false) {
+        resumeAt = nil
+        if reopens, hasMedia, JSON.flag(lastLoad?["live"]) != true, archive == nil {
+            // Coming back may have just loaded it again, which hasn't reached its place yet.
+            let seconds = max(engine.currentTime, reopenedFrom ?? 0)
+            if seconds >= 1 {
+                resumeAt = (seconds * 1000, Date().addingTimeInterval(120))
+                AppLog.info("player", "the page loads again; its title starts again at \(Int(seconds))s")
+            }
+        }
         if loadedURL != nil { stop() }
         nowPlaying.setItem(nil)
+    }
+
+    /// Where the title the page reopens after loading again starts, for a while.
+    private var resumeAt: (ms: Double, until: Date)?
+
+    /// The page's first load after it loaded again, from where its title was stopped.
+    private func resumed(_ message: [String: Any]) -> [String: Any] {
+        guard let resume = resumeAt else { return message }
+        resumeAt = nil
+        guard Date() < resume.until, JSON.flag(message["live"]) != true, JSON.flag(message["append"]) != true,
+              (JSON.number(message["startMs"]) ?? 0) < resume.ms else { return message }
+        var message = message
+        message["startMs"] = resume.ms
+        return message
     }
 
     private func load(_ message: [String: Any]) {
@@ -566,6 +596,7 @@ final class PlayerChannel {
                 guard current == self.generation else { return }
                 self.applyTransport()
                 self.event("loaded")
+                self.reopenedFrom = nil
                 self.playingUpscaled = options.upscalesLowResolutionVideo
                 self.applyUpscaling()
                 if self.wantsPaused { self.engine.pause() } else { self.engine.play() }
